@@ -17,16 +17,16 @@ Business questions were first analyzed in **Google BigQuery** using SQL — cove
 ## Dashboard
 
 ### Sales
-![Sales](images/01_sales.png)
+![Sales](01_sales.png)
 
 ### Customer
-![Customer](images/02_customer.png)
+![Customer](02_customer.png)
 
 ### Customer Experience
-![Customer Experience](images/03_customer_experience.png)
+![Customer Experience](03_customer_experience.png)
 
 ### Reviews
-![Reviews](images/04_reviews.png)
+![Reviews](04_reviews.png)
 
 ---
 
@@ -40,19 +40,13 @@ Business questions were first analyzed in **Google BigQuery** using SQL — cove
 
 ---
 
-## Structure
+## Files
 
 ```
-sql/
-├── 00_data_quality_check.sql
-├── 01_products.sql
-├── 02_customers.sql
-├── 03_geography.sql
-├── 04_customer_experience.sql
-└── 05_reviews.sql
-images/
-├── 01_sales.png
-├── 02_customer.png
-├── 03_customer_experience.png
-└── 04_reviews.png
+00_data_quality_check.sql
+01_products.sql
+02_customers.sql
+03_geography.sql
+04_customer_experience.sql
+05_reviews.sql
 ```
